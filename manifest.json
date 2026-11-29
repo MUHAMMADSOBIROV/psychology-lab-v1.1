@@ -1,0 +1,9 @@
+{
+  "name": "PSYCHOLOGY LAB V1.1 — Psixologik Ta’lim Platformasi",
+  "short_name": "PsychologyLab",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#090E17",
+  "theme_color": "#A78BFA"
+}
